@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CONTACT ME</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Georgia", serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #000, #4f5b66);
+            color: white;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            margin: 40px 60px 0;
+            display: flex;
+            justify-content: flex-end;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        /* TITLE */
+        .page-title {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .page-title h1 {
+            font-size: 42px;
+            letter-spacing: 4px;
+        }
+
+        /* MAIN LAYOUT */
+        .about-container {
+            max-width: 1100px;
+            margin: 80px auto;
+            padding: 0 40px;
+            display: flex;
+            gap: 80px;
+            align-items: flex-start;
+        }
+
+        /* LEFT SIDE */
+        .about-image {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .about-image video {
+            width: 360px;
+            border-radius: 18px;
+        }
+
+        .email-note {
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .email-note a {
+            color: #6ea8ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .email-note a:hover {
+            text-decoration: underline;
+        }
+
+        /* RIGHT SIDE */
+        .main-content {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .contact-wrapper {
+            width: 420px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 18px;
+            padding: 18px 20px;
+            display: flex;
+            align-items: center;
+            transition: 0.3s;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .card a {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: white;
+            text-decoration: none;
+            width: 100%;
+        }
+
+        .card i {
+            font-size: 26px;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .fa-telegram { box-shadow: 0 0 12px #229ED9; }
+        .fa-whatsapp { box-shadow: 0 0 12px #25D366; }
+        .fa-instagram { box-shadow: 0 0 12px #E1306C; }
+
+        .card-text h3 {
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .card-text p {
+            font-size: 13px;
+            opacity: 0.8;
+        }
+
+        /* ADDRESS CARD */
+        .info-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 18px;
+            padding: 18px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .about-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .main-content {
+                justify-content: center;
+            }
+        }
+
+        .video-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.email-note {
+    width: 100%;
+    text-align: center;
+    margin-top: auto;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="index.html">HOME</a>
+        <a href="selfintro.html">ABOUT ME</a>
+        <a href="familia.html">GALLERY</a>
+        <a href="edupage.html">EDUCATION</a>
+        <a href="exppage.html">EXPERIENCES</a>
+        <a href="contactme.html">CONTACT</a>
+    </div>
+
+    <!-- TITLE -->
+    <div class="page-title">
+        <h1>CONTACT ME</h1>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="about-container">
+
+        <!-- LEFT -->
+        <div class="about-image">
+            <video autoplay muted loop playsinline>
+                <source src="gambar/WhatsApp Video 2026-01-05 at 18.11.33.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="email-note">
+                <h5>If you have any problem, please</h5>
+                <a href="mailto:2023890692@student.uitm.edu.my?subject=Problem Statement&body=Please describe your problem.">
+                    Mail Me
+                </a>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="main-content">
+            <div class="contact-wrapper">
+
+                <!-- SOCIAL -->
+                <div class="card">
+                    <a href="https://t.me/aimnhkimn" target="_blank">
+                        <i class="fa-brands fa-telegram"></i>
+                        <div class="card-text">
+                            <h3>Telegram</h3>
+                            <p>Chat with me instantly</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="card">
+                    <a href="https://wa.link/qh8wcj" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div class="card-text">
+                            <h3>WhatsApp</h3>
+                            <p>Fast responses</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="card">
+                    <a href="https://www.instagram.com/aimnhkimn" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                        <div class="card-text">
+                            <h3>Instagram</h3>
+                            <p>Visual life</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- ADDRESS + MAP (BAWAH SOCIAL) -->
+                <div class="info-card">
+                    <h3>My Address</h3>
+                    <p>
+                        No 402, Blok 12 Pangsapuri PKNS<br>
+                        Jalan Plumbum 7/95 Seksyen 7<br>
+                        40000 Shah Alam, Selangor
+                    </p>
+
+                    <a href="https://maps.app.goo.gl/Y7teuJ5V7GcdaRFE9"
+                       target="_blank"
+                       style="color:#6ea8ff; font-weight:bold;">
+                        View on Google Maps
+                    </a>
+
+                    <iframe
+                        src="https://www.google.com/maps?q=Seksyen+7+Shah+Alam&output=embed"
+                        width="100%"
+                        height="180"
+                        style="border:0; border-radius:12px; margin-top:12px;"
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

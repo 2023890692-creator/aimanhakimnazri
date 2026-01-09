@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TAKE A PEEK INSIDE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Georgia", serif;
+        }
+
+        body {
+             min-height: 100vh;
+             background: radial-gradient(circle at bottom right, #4f5b66, #000);
+             color: white;
+             padding: 60px;
+        }
+
+        .navbar {
+            position: absolute;
+            top: 40px;
+            right: 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .gallery-header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .gallery-header p {
+            opacity: 0.7;
+            margin-bottom: 50px;
+        }
+
+        .gallery-section {
+            margin-bottom: 70px;
+        }
+
+        .gallery-section h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .slider-wrapper {
+            position: relative;
+        }
+
+        .slider {
+            display: flex;
+            gap: 25px;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .slider img {
+            width: 260px;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 20px;
+            flex-shrink: 0;
+        }
+
+        .arrow {
+            position: absolute;
+            top: 50p%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            color: white;
+            font-size: 28px;
+            padding: 10px 16px;
+            cursor: pointer;
+            border-radius: 50%;
+        }
+
+        .arrow:hover {
+            background: rgb(255, 255, 255, 0.3);
+        }
+
+        .arrow.left {
+            left: -25px;
+        }
+
+        .arrow.right {
+            right: -25px;
+        }
+
+        @media (max-width: 768px) {
+            .slider img {
+                width: 200px;
+                height: 280px;
+            }
+
+            .arrow.left {
+                left: 0;
+            }
+
+            .arrow.right {
+                right: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="menu">
+            <a href="index.html">HOME</a>
+            <a href="selfintro.html">ABOUT ME</a>
+            <a href="familia.html">GALLERY</a>
+            <a href="edupage.html">EDUCATION</a>
+            <a href="exppage.html">EXPERIENCES</a>
+            <a href="contactme.html">CONTACT</a>
+        </div>
+    </div>
+
+    <div class="gallery-header">
+        <h1>My Gallery</h1>
+        <p>Moments with friends and my beloved family.</p>
+    </div>
+
+    <div class="gallery-section">
+        <h2>Family</h2>
+        <div class="slider-wrapper">
+            <button class="arrow left" onclick="slide('family', -1)">‹</button>
+            <div class="slider" id="family">
+                <img src="gambar/WhatsApp Image 2026-01-04 at 22.18.51.jpeg">
+                <img src="gambar/ayah.jpg">
+                <img src="gambar/mama.jpg">
+                <img src="gambar/kakak.jpeg">
+                <img src="gambar/tisya.jpg">
+                <img src="gambar/abang.jpg">
+                <img src="gambar/harith1.jpg">
+                <img src="gambar/sarah.jpg">
+                <img src="gambar/umrah.jpg">
+                <img src="gambar/lego.jpg">
+                <img src="gambar/sibs.jpg">
+                <img src="gambar/sibs1.jpg">
+            </div>
+            <button class="arrow right" onclick="slide('family', 1)">›</button>
+        </div> 
+    </div>
+
+    <div class="gallery-section">
+        <h2>Friends</h2>
+        <div class="slider-wrapper">
+            <button class="arrow left" onclick="slide('friends', -1)">‹</button>
+            <div class="slider" id="friends">
+                <img src="gambar/3.jpg">
+                <img src="gambar/bola.jpg">
+                <img src="gambar/bola2.jpg">
+                <img src="gambar/bola3.jpg">
+                <img src="gambar/class.jpg">
+                <img src="gambar/pi.jpg">
+                <img src="gambar/raya.jpg">
+                <img src="gambar/bola4.jpg">
+                <img src="gambar/gsd.jpg">
+                <img src="gambar/sibs2.jpg">
+                <img src="gambar/classmate.jpg">
+                <img src="gambar/pantai.jpg">
+                <img src="gambar/bola4.jpg">
+
+            </div>
+            <button class="arrow right" onclick="slide('friends', 1)">›</button>
+        </div>
+    </div>
+
+    <script>
+        function slide(id, direction) {
+            const slider = document.getElementById(id);
+            slider.scrollLeft += direction * 300;
+        }
+    </script>
+
+    <audio id="bg-music" autoplay loop>
+        <source src="lagu/Berlin - Take My Breath Away (Official Video - Top Gun).mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const music = document.getElementById("bg-music");
+        music.volume = 0.3;
+    </script>
+</body> 
+</html>
